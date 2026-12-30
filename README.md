@@ -5,8 +5,7 @@ walking upstairs, walking downstairs, sitting, standing or lying down. Nine
 channels of accelerometer and gyroscope data (2.56 s windows at 50 Hz) become
 100 hand-built features, and two classifiers are trained and compared.
 
-This is a working implementation of the activity-recognition idea from my
-wearable tracker project, trained and evaluated on a public dataset so the
+The classifiers are trained and evaluated on a public dataset, so the
 numbers can be checked by anyone.
 
 ## Results
@@ -82,11 +81,10 @@ known answers (a 5 Hz sine wave must report a 5 Hz dominant frequency).
 
 ## What this is not
 
-* **Not my original wearable data.** The original project used a custom
-  wearable device. This repository trains on the public UCI HAR dataset
-  (30 volunteers, Samsung Galaxy S II on the waist), which is why the results
-  above are reproducible by anyone and why they say nothing about the
-  original hardware.
+* **Trained on a public dataset, not on recordings of my own.** This
+  repository trains on the public UCI HAR dataset (30 volunteers, Samsung
+  Galaxy S II on the waist), which is why the results above are reproducible
+  by anyone.
 * **Not a state-of-the-art claim.** Published results on this dataset reach
   the mid 90s with deeper models and the full 561-feature set. 90% from 100
   hand-built features is the honest ceiling of this approach, not a record.
