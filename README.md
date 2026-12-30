@@ -8,6 +8,10 @@ channels of accelerometer and gyroscope data (2.56 s windows at 50 Hz) become
 The classifiers are trained and evaluated on a public dataset, so the
 numbers can be checked by anyone.
 
+**What it does not handle:** transitions between activities, since every 2.56 s window gets a
+single label; any activity outside the six in UCI HAR; and data from a device worn anywhere
+other than the waist, which is where this dataset's phone sat.
+
 ## Results
 
 Measured by this code on the official UCI HAR test split (2,947 windows from
